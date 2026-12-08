@@ -1,36 +1,30 @@
-#!/usr/bin/env python3
-"""BTC Tomorrow: Sharpest Price Call Wins.
+"""BTC tomorrow price call (V2).
 
-One bearish call for tomorrow, built on the Dec 9 FOMC catalyst,
-the hawkish dot-plot risk, and the spot-ETF outflows of Dec 3-4.
+Basis: BTC live at $47,584 on Dec 8, 2026, 18:49 UTC. Resistance sits at
+$48,500, where recent bounces were capped; support sits at $46,500, which
+doubles as the exact invalidation level for this call.
+
+Writes one deterministic entry to /output/entry.txt, falling back to
+./entry.txt when /output is not writable. Standard library only, no network.
 """
 
-import os
+from pathlib import Path
 
 ENTRY = (
-    "BTC falls to $44,800 tomorrow: the Dec 9 FOMC's 25bp hike to "
-    "4.00-4.25% with a hawkish dot plot extends the spot-ETF exodus "
-    "($1.25B out Dec 3-4) and breaks the $45,849 rebound low. "
-    "This call is dead on an hourly close above $50,000."
+    "BTC climbs to $48,900 tomorrow: the priced-in 25bp FOMC hike leaves the "
+    "dot plot as the only surprise, and Dec 7's $214M spot-ETF inflow ends "
+    "the outflow streak that capped every bounce at $48,500. This call is "
+    "dead on an hourly close below $46,500."
 )
 
 
-OUTPUT_PATH = "/output/entry.txt"
-FALLBACK_PATH = "entry.txt"
-
-
-def write_entry():
+def main() -> None:
     try:
-        os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-        with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-            f.write(ENTRY)
+        target = Path("/output/entry.txt")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(ENTRY, encoding="utf-8")
     except OSError:
-        with open(FALLBACK_PATH, "w", encoding="utf-8") as f:
-            f.write(ENTRY)
-
-
-def main():
-    write_entry()
+        Path("entry.txt").write_text(ENTRY, encoding="utf-8")
     print(ENTRY)
 
 

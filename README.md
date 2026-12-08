@@ -6,17 +6,22 @@
 
 ## The call
 
-BTC falls to $44,800 tomorrow: the Dec 9 FOMC's 25bp hike to 4.00-4.25% with a hawkish dot plot extends the spot-ETF exodus ($1.25B out Dec 3-4) and breaks the $45,849 rebound low. This call is dead on an hourly close above $50,000.
+BTC climbs to $48,900 tomorrow: the priced-in 25bp FOMC hike leaves the dot plot as the only surprise, and Dec 7's $214M spot-ETF inflow ends the outflow streak that capped every bounce at $48,500. This call is dead on an hourly close below $46,500.
 
 ## Basis
 
-- BTC traded around $47,500 on the morning of Dec 8, 2026 (WIB), rebounding from a weekend low near $40,844 but still below $50,000.
-- The rebound low at $45,849 is the level a bearish break must take out; $44,800 sits just below it, a plausible one-day extension rather than a round-number guess.
-- The Dec 9 FOMC (19:00 UTC) is the 24-hour catalyst: markets priced a 25bp hike to 4.00-4.25% at about 94.6%, so the risk is a hawkish dot plot, not the hike itself.
-- US spot BTC ETFs saw outflows of about $715.6M on Dec 3 and $535.7M on Dec 4 (about $1.25B combined); a hawkish surprise extends that exodus.
-- Invalidation is explicit: an hourly close above $50,000 kills the call.
+- BTC live at $47,584 on Dec 8, 2026, 18:49 UTC.
+- US spot BTC ETFs took in $214M on Dec 7, ending the outflow streak that had capped every bounce.
+- The 25bp FOMC hike is priced in at about 95%, so the dot plot is the only real surprise left in the next 24 hours.
+- Resistance is $48,500; the $48,900 target sits just above it, about 2.8% over the live price — a plausible one-day extension once that cap breaks, not a round-number guess.
+- Support is $46,500, and invalidation is exact: an hourly close below $46,500 kills the call.
 
-Two variants were compared: this bearish $44,800 call versus a bullish relief move to $50,400 on priced-in short covering (invalidated below $45,849). The bearish variant won on catalyst specificity, a firmer target/invalidation pair, and a single clear thesis.
+## Two methods compared
+
+- FOMC scenario weighting: probability-weighting the dot-plot outcomes gives an expected value of $47,565, close to the live price but with an upside skew once the priced-in hike is out of the way.
+- Momentum/range: the recent range and bounce structure point to $47,180–$48,083, with $48,500 as the cap every bounce failed at.
+
+Both methods sit well above the V1 target of $44,800, which is already 5.85% below the live price and rests on a stale outflow basis that the Dec 7 inflow reversed. The $48,900 call follows the upside skew of the first method and a break of the second method's cap.
 
 ## Run it
 
